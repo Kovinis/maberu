@@ -19,6 +19,7 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"ProfessionalService","name":"Maberu","description":"Microsoft Azure and Power Platform solutions for business.","url":"https://maberu.github.io/","email":"info@maberusolutions.com"}
   </script>
+  <script type="application/ld+json" id="faq-ld">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why choose Maberu?", "acceptedAnswer": {"@type": "Answer", "text": "One team covers Azure engineering and Power Platform delivery, and you talk directly to the people building your solution. There are no hand-offs between consultants, developers and a separate cloud vendor, so decisions are made quickly and nothing gets lost. You get one accountable partner and a solution that fits your whole Microsoft setup, not just one piece of it."}}, {"@type": "Question", "name": "We're not technical. Can we still work with you?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We start from your process, not the technology: we map how work flows today in plain language and show working screens early. You react to something real instead of reading specifications, so you can steer the result without learning the jargon and end up with a tool your team understands from day one."}}, {"@type": "Question", "name": "What do you need from us to get started?", "acceptedAnswer": {"@type": "Answer", "text": "A short call, one person who knows the process, and access to a test environment in your Microsoft 365 tenant. We handle the setup, documentation and technical decisions, so your team gives a few hours a week instead of a full-time project role, and daily work keeps running while we build."}}, {"@type": "Question", "name": "How long does a project take?", "acceptedAnswer": {"@type": "Answer", "text": "Most first releases ship in 3–6 weeks, delivered in short milestones agreed up front. Each milestone ends with something your team can use and give feedback on, so you see value within weeks and never wait months to find out whether the project is on track."}}, {"@type": "Question", "name": "Can we start with something small?", "acceptedAnswer": {"@type": "Answer", "text": "Absolutely. Many clients start with one process, such as an approval, a checklist or a report. A small first project proves the approach with low cost and low risk, so you can measure the result before you decide to expand."}}, {"@type": "Question", "name": "Power Platform or custom Azure code?", "acceptedAnswer": {"@type": "Answer", "text": "We use Power Platform where speed and business ownership matter, and Azure code for complex, high-volume or deeply integrated needs, often a mix of both. Choosing per requirement avoids over-engineering simple things and under-building critical ones, so you pay for the complexity you actually need and get a solution that is easy to change later."}}, {"@type": "Question", "name": "Do we need to buy extra Microsoft licences?", "acceptedAnswer": {"@type": "Answer", "text": "Often not. Many Microsoft 365 plans already include Power Apps and Power Automate for standard connectors like SharePoint, Teams and Outlook. We check your current licences before we design anything and only recommend premium licences when a feature clearly needs them, so there are no surprise costs after launch."}}, {"@type": "Question", "name": "Can it connect to our existing systems?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Through standard connectors, APIs and Azure integration services we connect to ERP and CRM systems, SQL databases, SharePoint, Excel and most modern cloud tools. Your data moves between systems automatically instead of being copied by hand, which means fewer errors and less time spent on re-typing."}}, {"@type": "Question", "name": "We already run everything in Excel and SharePoint. Do we start from scratch?", "acceptedAnswer": {"@type": "Answer", "text": "No. We build on what you have: existing lists, files and structures become the starting point and are migrated in a controlled way. Your team keeps familiar data and naming, adoption is faster, and none of the work you have already done is wasted."}}, {"@type": "Question", "name": "Who owns the solution?", "acceptedAnswer": {"@type": "Answer", "text": "You do. Everything is built in your own Microsoft tenant and your repositories, with documentation handed over at the end. There is no vendor lock-in, so your IT team or any other partner can take over, and the solution stays a company asset rather than a dependency."}}, {"@type": "Question", "name": "Is it secure and GDPR-compliant?", "acceptedAnswer": {"@type": "Answer", "text": "We build on Entra ID sign-in, role-based access, data loss prevention policies and least-privilege principles, and your data stays inside your Microsoft environment. Security is designed in from the start instead of patched on later, which helps you meet GDPR and internal audit requirements with confidence."}}, {"@type": "Question", "name": "How much does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on scope, so after a free consultation we give you a written estimate broken down by milestone. You know what each phase delivers and what it costs before you commit, and can stop or adjust after any milestone. No open-ended bills."}}, {"@type": "Question", "name": "How will our staff learn to use it?", "acceptedAnswer": {"@type": "Answer", "text": "We design apps around how your people already work, and finish each project with short hands-on training and simple guides. Familiar layouts and Microsoft tools your team already uses mean little retraining, so adoption is quick and the solution actually gets used."}}, {"@type": "Question", "name": "Do you offer ongoing support?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Flexible monthly plans cover monitoring, fixes and enhancements. Problems are spotted and solved before they disrupt work, and your solution keeps improving as your business changes, without a new project each time."}}, {"@type": "Question", "name": "We're an IT company. Can we partner with you?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We work with MSPs and IT providers as a delivery partner for Azure and Power Platform projects, including white-label work. You can offer these services to your clients without hiring specialists, and we hand over clean, documented solutions your team can support."}}]}</script>
 </head>
 <body>
 
@@ -96,12 +97,14 @@
 <section class="section" id="services">
   <div class="wrap">
     <p class="eyebrow">What we do</p>
-    <h2>One partner for the whole Microsoft stack.</h2>
+    <h2 class="has-intro">One partner for the whole Microsoft stack.</h2>
+    <p class="section-intro">From the cloud back end to the app on your team's phone, we design, build and support every layer, so nothing gets lost between vendors. One team owns the result: Azure infrastructure, Power Platform apps and automations, reporting and AI, all running securely in your own Microsoft 365 tenant.</p>
     <div class="bento">
       <article class="card big reveal">
         <div class="ico">☁</div>
         <h3>Azure Cloud &amp; Integration</h3>
         <p>Secure, scalable back ends: Functions, App Service, Logic Apps, API Management, SQL and Cosmos DB. Infrastructure as code from day one.</p>
+        <ul class="pills"><li>Azure Functions</li><li>App Service</li><li>Logic Apps</li><li>API Management</li><li>Azure SQL</li><li>Cosmos DB</li><li>Service Bus</li><li>Key Vault</li><li>Azure OpenAI</li><li>Bicep &amp; Terraform</li><li>Azure DevOps</li><li>GitHub Actions</li><li>Azure Monitor</li></ul>
       </article>
       <article class="card reveal" style="--d:100ms">
         <div class="ico">▣</div>
@@ -118,6 +121,11 @@
         <h3>Power BI &amp; Data</h3>
         <p>Dashboards leadership trusts, on a clean Dataverse or SQL model.</p>
       </article>
+      <article class="card reveal" style="--d:200ms">
+        <div class="ico">◈</div>
+        <h3>Dynamics 365</h3>
+        <p>Sales, Customer Service and Field Service set up around how your team actually works, not the other way round.</p>
+      </article>
       <article class="card wide reveal" style="--d:200ms">
         <div class="ico">✦</div>
         <h3>AI &amp; Copilot Studio</h3>
@@ -127,6 +135,31 @@
         <div class="ico">⛨</div>
         <h3>Governance &amp; ALM</h3>
         <p>Environments, DLP, solutions and CI/CD so citizen development stays safe.</p>
+      </article>
+      <article class="card reveal" style="--d:400ms">
+        <div class="ico">≣</div>
+        <h3>Dataverse</h3>
+        <p>One secure, structured home for your business data, shared across apps, flows and reports.</p>
+      </article>
+      <article class="card reveal" style="--d:100ms">
+        <div class="ico">⬚</div>
+        <h3>Power Pages</h3>
+        <p>Customer and partner portals with sign-in, forms and self-service, connected to your data.</p>
+      </article>
+      <article class="card reveal" style="--d:200ms">
+        <div class="ico">▤</div>
+        <h3>SharePoint &amp; Microsoft 365</h3>
+        <p>Intranets, document libraries and Lists that people find and use, with permissions that make sense.</p>
+      </article>
+      <article class="card reveal" style="--d:300ms">
+        <div class="ico">◎</div>
+        <h3>Microsoft Teams</h3>
+        <p>Apps, approvals and bots inside Teams, so work happens where your people already are.</p>
+      </article>
+      <article class="card reveal" style="--d:400ms">
+        <div class="ico">⚷</div>
+        <h3>Entra ID &amp; Security</h3>
+        <p>Single sign-on, roles and conditional access so the right people see the right data.</p>
       </article>
     </div>
   </div>
@@ -158,6 +191,23 @@
   </div>
 </section>
 
+<!-- 7b. Industries -->
+<section class="section" id="industries">
+  <div class="wrap">
+    <p class="eyebrow">Who we work with</p>
+    <h2 class="has-intro">Built for how your sector works.</h2>
+    <p class="section-intro">The Microsoft tools are the same everywhere. The processes are not. Here is where we typically help.</p>
+    <div class="cases industries">
+      <div class="case reveal" style="--d:0ms"><span class="tag">Manufacturing</span><h3>Shop floor to office</h3><p>Production reports, quality checklists and maintenance requests in Power Apps on tablets, with Power BI showing output and downtime in real time.</p></div>
+      <div class="case reveal" style="--d:100ms"><span class="tag">IT providers &amp; partners</span><h3>Your Power Platform bench</h3><p>We work alongside MSPs and IT companies as a delivery partner: white-label builds, extra capacity for Azure and Power Platform projects, and handover your team can support.</p></div>
+      <div class="case reveal" style="--d:200ms"><span class="tag">Schools &amp; education</span><h3>Less admin, more teaching</h3><p>Enrolment forms, absence and incident reporting, equipment booking and staff approvals on Microsoft 365 and Teams, tools schools already have.</p></div>
+      <div class="case reveal" style="--d:0ms"><span class="tag">Logistics &amp; distribution</span><h3>Every order accounted for</h3><p>Delivery tracking, driver checklists and exception alerts with Power Automate, connected to your ERP or WMS through Azure.</p></div>
+      <div class="case reveal" style="--d:100ms"><span class="tag">Professional services</span><h3>Clean data, faster billing</h3><p>Client onboarding, time and project tracking in Dataverse, with Dynamics 365 or Power BI for pipeline and utilisation.</p></div>
+      <div class="case reveal" style="--d:200ms"><span class="tag">Public sector &amp; NGOs</span><h3>Secure and accountable</h3><p>Case management, grant and volunteer tracking with audit trails, Entra ID sign-in and data that stays in your own tenant.</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- 8. Testimonials -->
 <section class="section alt" id="voices">
   <div class="wrap">
@@ -181,12 +231,25 @@
       <p class="muted">Not listed? <a href="#contact">Ask us directly.</a></p>
     </div>
     <div class="faq">
-      <details><summary>Why choose Maberu?</summary><p>We combine Azure engineering with practical Power Platform delivery. You work directly with the people building your solution, get clear scope and milestones, and keep everything in your own tenant.</p></details>
-      <details><summary>Power Platform or custom Azure code?</summary><p>Power Platform for speed and business-owned processes; Azure code for complex, high-scale or deeply integrated needs. Often a mix of both.</p></details>
-      <details><summary>How long does a project take?</summary><p>Most first releases ship in 3–6 weeks. We agree scope and milestones up front.</p></details>
-      <details><summary>Who owns the solution?</summary><p>You do. Everything lives in your tenant and your repositories.</p></details>
-      <details><summary>Is it secure?</summary><p>We use Entra ID, role-based access, DLP policies and least-privilege principles on every project.</p></details>
-      <details><summary>Do you offer ongoing support?</summary><p>Yes: flexible monthly plans for monitoring, fixes and enhancements.</p></details>
+      <h3 class="faq-group">Getting started</h3>
+      <details><summary>Why choose Maberu?</summary><p>One team covers Azure engineering and Power Platform delivery, and you talk directly to the people building your solution. There are no hand-offs between consultants, developers and a separate cloud vendor, so decisions are made quickly and nothing gets lost. You get one accountable partner and a solution that fits your whole Microsoft setup, not just one piece of it.</p></details>
+      <details><summary>We're not technical. Can we still work with you?</summary><p>Yes. We start from your process, not the technology: we map how work flows today in plain language and show working screens early. You react to something real instead of reading specifications, so you can steer the result without learning the jargon and end up with a tool your team understands from day one.</p></details>
+      <details><summary>What do you need from us to get started?</summary><p>A short call, one person who knows the process, and access to a test environment in your Microsoft 365 tenant. We handle the setup, documentation and technical decisions, so your team gives a few hours a week instead of a full-time project role, and daily work keeps running while we build.</p></details>
+      <details><summary>How long does a project take?</summary><p>Most first releases ship in 3–6 weeks, delivered in short milestones agreed up front. Each milestone ends with something your team can use and give feedback on, so you see value within weeks and never wait months to find out whether the project is on track.</p></details>
+      <details><summary>Can we start with something small?</summary><p>Absolutely. Many clients start with one process, such as an approval, a checklist or a report. A small first project proves the approach with low cost and low risk, so you can measure the result before you decide to expand.</p></details>
+      <h3 class="faq-group">Platform &amp; integration</h3>
+      <details><summary>Power Platform or custom Azure code?</summary><p>We use Power Platform where speed and business ownership matter, and Azure code for complex, high-volume or deeply integrated needs, often a mix of both. Choosing per requirement avoids over-engineering simple things and under-building critical ones, so you pay for the complexity you actually need and get a solution that is easy to change later.</p></details>
+      <details><summary>Do we need to buy extra Microsoft licences?</summary><p>Often not. Many Microsoft 365 plans already include Power Apps and Power Automate for standard connectors like SharePoint, Teams and Outlook. We check your current licences before we design anything and only recommend premium licences when a feature clearly needs them, so there are no surprise costs after launch.</p></details>
+      <details><summary>Can it connect to our existing systems?</summary><p>Yes. Through standard connectors, APIs and Azure integration services we connect to ERP and CRM systems, SQL databases, SharePoint, Excel and most modern cloud tools. Your data moves between systems automatically instead of being copied by hand, which means fewer errors and less time spent on re-typing.</p></details>
+      <details><summary>We already run everything in Excel and SharePoint. Do we start from scratch?</summary><p>No. We build on what you have: existing lists, files and structures become the starting point and are migrated in a controlled way. Your team keeps familiar data and naming, adoption is faster, and none of the work you have already done is wasted.</p></details>
+      <h3 class="faq-group">Security &amp; ownership</h3>
+      <details><summary>Who owns the solution?</summary><p>You do. Everything is built in your own Microsoft tenant and your repositories, with documentation handed over at the end. There is no vendor lock-in, so your IT team or any other partner can take over, and the solution stays a company asset rather than a dependency.</p></details>
+      <details><summary>Is it secure and GDPR-compliant?</summary><p>We build on Entra ID sign-in, role-based access, data loss prevention policies and least-privilege principles, and your data stays inside your Microsoft environment. Security is designed in from the start instead of patched on later, which helps you meet GDPR and internal audit requirements with confidence.</p></details>
+      <h3 class="faq-group">Cost &amp; support</h3>
+      <details><summary>How much does it cost?</summary><p>It depends on scope, so after a free consultation we give you a written estimate broken down by milestone. You know what each phase delivers and what it costs before you commit, and can stop or adjust after any milestone. No open-ended bills.</p></details>
+      <details><summary>How will our staff learn to use it?</summary><p>We design apps around how your people already work, and finish each project with short hands-on training and simple guides. Familiar layouts and Microsoft tools your team already uses mean little retraining, so adoption is quick and the solution actually gets used.</p></details>
+      <details><summary>Do you offer ongoing support?</summary><p>Yes. Flexible monthly plans cover monitoring, fixes and enhancements. Problems are spotted and solved before they disrupt work, and your solution keeps improving as your business changes, without a new project each time.</p></details>
+      <details><summary>We're an IT company. Can we partner with you?</summary><p>Yes. We work with MSPs and IT providers as a delivery partner for Azure and Power Platform projects, including white-label work. You can offer these services to your clients without hiring specialists, and we hand over clean, documented solutions your team can support.</p></details>
     </div>
   </div>
 </section>
